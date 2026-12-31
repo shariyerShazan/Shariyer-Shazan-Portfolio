@@ -15,41 +15,43 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://shariyer-shazan.ver
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Shariyer Shazan | Lead Software & DevOps Engineer (NestJS, AWS EKS, Kubernetes, React Native)",
-    template: "%s | Shariyer Shazan"
+    default: "Shariyer Shazan | Lead Software & DevOps Engineer — YouFresh (Grovr)",
+    template: "%s | Shariyer Shazan",
   },
+  applicationName: "Shariyer Shazan Portfolio",
+  category: "technology",
   verification: {
     google: "google1d6343d8e9a74899",
   },
-  description: "Official portfolio of Shariyer Shazan — Lead Software & DevOps Engineer at YouFresh LLC (Grovr: Health 360). Core NestJS framework contributor (3 merged PRs) specializing in NestJS, Node.js, TypeScript, AWS EKS, k3s, Kubernetes, Terraform, Ansible, React Native (Expo), Next.js, Three.js, LiveKit WebRTC, RevenueCat, and AI systems.",
+  description:
+    "Shariyer Shazan — Lead Software & DevOps Engineer at YouFresh LLC, building Grovr: Health 360 (Google Play & App Store). NestJS Core Contributor, AWS EKS & Kubernetes.",
   alternates: {
     canonical: "/",
   },
   keywords: [
     "Shariyer Shazan",
     "Md Shariyer Shazan",
-    "Shariyer Shazan Developer",
     "Shariyer Shazan YouFresh",
-    "YouFresh LLC Lead Engineer",
-    "Grovr Developer",
+    "Shariyer Shazan Grovr",
+    "Shariyer Shazan DevOps Engineer",
+    "Shariyer Shazan Software Engineer",
+    "Shariyer Shazan Lead Software Engineer",
+    "YouFresh LLC",
+    "YouFresh Lead Software & DevOps Engineer",
     "Grovr Health 360",
+    "Grovr Developer",
+    "Grovr App Engineer",
     "Lead Software & DevOps Engineer",
-    "Lead DevOps Engineer",
-    "Lead Software Engineer",
-    "Backend Specialist",
+    "DevOps Software Engineer",
     "NestJS Core Contributor",
-    "AWS EKS Engineer",
-    "Kubernetes Terraform Architect",
-    "Node.js Backend Developer",
-    "NestJS Developer",
-    "Microservice Architecture",
-    "React Native Expo Developer",
+    "AWS EKS Kubernetes Engineer",
+    "Terraform Ansible DevOps",
+    "React Native Expo Published App",
     "LiveKit WebRTC Engineer",
-    "RevenueCat IAP Developer",
-    "TypeScript Engineer",
-    "Kafka Event-Driven Developer",
-    "Dhaka DevOps Engineer",
-    "Bangladesh Senior Backend Engineer",
+    "RevenueCat Stripe Connect Developer",
+    "TypeScript NestJS Node.js Architect",
+    "Dhaka DevOps & Software Engineer",
+    "Bangladesh Lead Software Engineer",
   ],
   authors: [{ name: "Md Shariyer Shazan", url: siteUrl }],
   creator: "Md Shariyer Shazan",
@@ -66,35 +68,27 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: [
-      { url: "/profile.jpg", sizes: "any" },
-    ],
-    apple: [
-      { url: "/profile.jpg", sizes: "180x180", type: "image/jpeg" },
-    ],
+    icon: [{ url: "/profile.jpg", sizes: "any" }],
+    apple: [{ url: "/profile.jpg", sizes: "180x180", type: "image/jpeg" }],
   },
   openGraph: {
     type: "profile",
     locale: "en_US",
     url: siteUrl,
-    title: "Shariyer Shazan | Lead Software & DevOps Engineer (NestJS, AWS EKS, Kubernetes, React Native)",
-    description: "Official portfolio of Shariyer Shazan — Lead Software & DevOps Engineer at YouFresh LLC (Grovr: Health 360). Core NestJS contributor specializing in NestJS, AWS EKS, k3s, Terraform, Ansible, React Native (Expo), LiveKit WebRTC, RevenueCat, and AI systems.",
-    siteName: "Shariyer Shazan Portfolio",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "Shariyer Shazan - Lead Software & DevOps Engineer Portfolio",
-      },
-    ],
+    firstName: "Md Shariyer",
+    lastName: "Shazan",
+    username: "shariyerShazan",
+    title: "Shariyer Shazan | Lead Software & DevOps Engineer — YouFresh (Grovr)",
+    description:
+      "Lead Software & DevOps Engineer at YouFresh LLC leading Grovr: Health 360 (published on Google Play & App Store). NestJS Core Contributor, AWS EKS, Kubernetes & Terraform.",
+    siteName: "Shariyer Shazan — Lead Software & DevOps Engineer",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Shariyer Shazan | Lead Software & DevOps Engineer (NestJS, AWS EKS, Kubernetes, React Native)",
-    description: "Official portfolio of Shariyer Shazan — Lead Software & DevOps Engineer at YouFresh LLC (Grovr: Health 360). Core NestJS contributor specializing in NestJS, AWS EKS, k3s, Terraform, Ansible, React Native (Expo), LiveKit WebRTC, RevenueCat, and AI systems.",
+    title: "Shariyer Shazan | Lead Software & DevOps Engineer — YouFresh (Grovr)",
+    description:
+      "Lead Software & DevOps Engineer at YouFresh LLC leading Grovr: Health 360 (published on Google Play & App Store). NestJS Core Contributor, AWS EKS & Kubernetes.",
     creator: "@SJan_1293",
-    images: ["/og-image.png"],
   },
 };
 
@@ -104,123 +98,166 @@ const jsonLd = {
     {
       "@type": "Person",
       "@id": `${siteUrl}/#person`,
-      "name": "Md Shariyer Shazan",
+      "name": "Shariyer Shazan",
+      "alternateName": ["Md Shariyer Shazan", "Shazan", "shariyerShazan"],
       "givenName": "Md Shariyer",
       "familyName": "Shazan",
-      "additionalName": "Shariyer Shazan",
       "jobTitle": "Lead Software & DevOps Engineer",
-      "description": "Lead Software & DevOps Engineer at YouFresh LLC and verified NestJS core framework contributor (3 merged PRs). Specializes in backend systems, full-stack ecosystems, cloud architecture, and AWS/Kubernetes DevOps — taking complex products from system design and code all the way to published apps on the Google Play Store & Apple App Store and production AWS cloud.",
+      "description":
+        "Shariyer Shazan (Md Shariyer Shazan) is a Lead Software & DevOps Engineer at YouFresh LLC leading Grovr: Health 360 (published on Google Play Store & Apple App Store) and a verified NestJS core framework contributor (3 merged PRs). Specializes in backend systems, full-stack ecosystems, cloud architecture, and AWS/Kubernetes DevOps.",
       "url": siteUrl,
-      "image": `${siteUrl}/profile.jpg`,
-      "email": "shariyershazan1@gmail.com",
+      "mainEntityOfPage": {
+        "@id": `${siteUrl}/#profilepage`,
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": `${siteUrl}/profile.jpg`,
+        "caption": "Shariyer Shazan — Lead Software & DevOps Engineer at YouFresh LLC (Grovr: Health 360)",
+      },
+      "email": "mailto:shariyershazan1@gmail.com",
+      "nationality": "Bangladeshi",
+      "knowsLanguage": ["English", "Bengali", "Hindi", "Urdu"],
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Tejgaon",
         "addressRegion": "Dhaka",
-        "addressCountry": "Bangladesh"
+        "addressCountry": "Bangladesh",
       },
       "alumniOf": [
         {
           "@type": "EducationalOrganization",
           "name": "Southeast University",
-          "url": "https://www.seu.edu.bd"
+          "url": "https://www.seu.edu.bd",
         },
         {
           "@type": "EducationalOrganization",
-          "name": "BAF Shaheen College"
-        }
+          "name": "BAF Shaheen College",
+        },
       ],
-      "worksFor": [
+      "worksFor": {
+        "@id": `${siteUrl}/#youfresh`,
+      },
+      "affiliation": [
         {
-          "@type": "Organization",
-          "name": "YouFresh LLC",
-          "description": "Healthcare, nutrition, and telehealth platform company, creator of the Grovr ecosystem.",
-          "employee": {
-            "@type": "Person",
-            "name": "Md Shariyer Shazan"
-          }
+          "@id": `${siteUrl}/#youfresh`,
         },
         {
           "@type": "Organization",
           "name": "Softvence",
-          "description": "Software engineering company behind the Canine Registry SaaS platform."
-        }
+          "description": "Software engineering company behind the Canine Registry SaaS platform.",
+        },
+        {
+          "@type": "Organization",
+          "name": "NestJS",
+          "url": "https://github.com/nestjs/nest",
+        },
       ],
       "hasOccupation": {
         "@type": "Occupation",
         "name": "Lead Software & DevOps Engineer",
-        "description": "Architects scalable distributed systems, event-driven microservices, cloud-native AWS EKS/k3s infrastructure, cross-platform App Store/Play Store mobile apps, and AI-integrated healthcare platforms.",
-        "skills": "TypeScript, JavaScript, Bash, Node.js, NestJS, Express.js, AWS EKS, EC2, k3s, Kubernetes, Terraform, Ansible, Docker, Helm, Jenkins, GitHub Actions, Prometheus, Grafana, Nginx, Caddy, Kafka, gRPC, GraphQL, PostgreSQL, Prisma, MongoDB, Mongoose, Redis, React, Next.js, Vite, Three.js, React Native, Expo, Socket.IO, LiveKit WebRTC, OpenAI, Google Gemini, Claude, LangChain, MCP, Stripe Connect, RevenueCat, Jest"
+        "alternateName": ["DevOps Engineer", "Software Engineer", "Lead Software Engineer", "Backend Architect"],
+        "occupationLocation": {
+          "@type": "Country",
+          "name": "United States (Remote from Bangladesh)",
+        },
+        "description":
+          "Leads end-to-end software engineering, cloud architecture, and AWS/Kubernetes DevOps for Grovr: Health 360 at YouFresh LLC, taking complex products to published apps on Google Play Store, Apple App Store, and production AWS cloud.",
+        "skills":
+          "TypeScript, JavaScript, Bash, Node.js, NestJS, Express.js, AWS EKS, EC2, k3s, Kubernetes, Terraform, Ansible, Docker, Helm, Jenkins, GitHub Actions, Prometheus, Grafana, Nginx, Caddy, Kafka, gRPC, GraphQL, PostgreSQL, Prisma, MongoDB, Mongoose, Redis, React, Next.js, Vite, Three.js, React Native, Expo, Socket.IO, LiveKit WebRTC, OpenAI, Google Gemini, Claude, LangChain, MCP, Stripe Connect, RevenueCat, Jest",
       },
       "knowsAbout": [
+        "DevOps Engineering",
         "Software Engineering",
-        "DevOps & Cloud Architecture",
+        "Cloud Architecture",
+        "Grovr: Health 360",
+        "YouFresh LLC",
         "Kubernetes, AWS EKS & k3s",
         "Terraform Infrastructure as Code",
         "Ansible Configuration Management",
         "Helm Charts",
         "Prometheus & Grafana Observability",
-        "Backend Development",
-        "System Architecture",
-        "Node.js",
         "NestJS Core Framework",
-        "TypeScript",
-        "React Native & Expo (App Store & Play Store)",
+        "Node.js & TypeScript",
+        "React Native & Expo (Google Play Store & Apple App Store)",
         "Next.js & Three.js",
-        "Distributed Systems",
-        "Apache Kafka",
-        "gRPC & GraphQL",
-        "Redis Caching",
-        "PostgreSQL & Prisma",
-        "MongoDB & Mongoose",
-        "Docker",
-        "CI/CD Automation (GitHub Actions & Jenkins)",
-        "Socket.IO",
-        "WebRTC & LiveKit",
-        "OpenAI, Google Gemini, LangChain & MCP",
-        "Stripe Connect & RevenueCat (Apple IAP & Google Play Billing)"
+        "Distributed Microservices (Apache Kafka, gRPC, GraphQL, Redis)",
+        "Real-Time Systems (Socket.IO, LiveKit WebRTC)",
+        "AI Systems (OpenAI, Google Gemini, Claude, LangChain, MCP)",
+        "Stripe Connect & RevenueCat (Apple IAP & Google Play Billing)",
       ],
       "sameAs": [
         "https://www.linkedin.com/in/md-shariyerShazan",
         "https://github.com/shariyerShazan",
         "https://x.com/SJan_1293",
         "https://www.facebook.com/darling.shazan",
-        "https://instagram.com/shariyer.shazan"
-      ]
+        "https://instagram.com/shariyer.shazan",
+      ],
+    },
+    {
+      "@type": "Organization",
+      "@id": `${siteUrl}/#youfresh`,
+      "name": "YouFresh LLC",
+      "alternateName": ["YouFresh", "GvrTech"],
+      "description":
+        "Healthcare, AI nutrition, and telehealth technology company behind Grovr: Health 360 across iOS, Android, Web, and AWS Cloud.",
+      "brand": {
+        "@id": `${siteUrl}/#grovr`,
+      },
     },
     {
       "@type": "WebSite",
       "@id": `${siteUrl}/#website`,
       "url": siteUrl,
-      "name": "Shariyer Shazan Portfolio",
-      "description": "Official engineering portfolio of Md Shariyer Shazan, Lead Software & DevOps Engineer and NestJS Core Contributor.",
-      "author": {
-        "@id": `${siteUrl}/#person`
-      }
+      "name": "Shariyer Shazan — Lead Software & DevOps Engineer",
+      "alternateName": "Shariyer Shazan Portfolio",
+      "description":
+        "Official portfolio of Shariyer Shazan (Md Shariyer Shazan), Lead Software & DevOps Engineer at YouFresh LLC (Grovr: Health 360) and NestJS Core Contributor.",
+      "publisher": {
+        "@id": `${siteUrl}/#person`,
+      },
     },
     {
-      "@type": "WebPage",
-      "@id": `${siteUrl}/#webpage`,
+      "@type": "ProfilePage",
+      "@id": `${siteUrl}/#profilepage`,
       "url": siteUrl,
-      "name": "Shariyer Shazan | Lead Software & DevOps Engineer (NestJS, AWS EKS, Kubernetes, React Native)",
+      "name": "Shariyer Shazan | Lead Software & DevOps Engineer — YouFresh (Grovr)",
       "isPartOf": {
-        "@id": `${siteUrl}/#website`
+        "@id": `${siteUrl}/#website`,
+      },
+      "mainEntity": {
+        "@id": `${siteUrl}/#person`,
       },
       "about": {
-        "@id": `${siteUrl}/#person`
+        "@id": `${siteUrl}/#person`,
       },
-      "description": "Official engineering portfolio of Shariyer Shazan — Lead Software & DevOps Engineer at YouFresh LLC (Grovr: Health 360). Specializing in NestJS, AWS EKS, k3s, Terraform, Ansible, React Native (Expo), LiveKit WebRTC, RevenueCat, and AI systems."
+      "dateCreated": "2025-08-01",
+      "dateModified": "2027-01-01",
+      "description":
+        "Official portfolio of Shariyer Shazan — Lead Software & DevOps Engineer at YouFresh LLC, building Grovr: Health 360 (published on Google Play Store & Apple App Store) and contributing to NestJS Core.",
     },
     {
       "@type": "SoftwareApplication",
       "@id": `${siteUrl}/#grovr`,
       "name": "Grovr: Health 360",
+      "alternateName": ["Grovr", "Grovr Health 360", "grovr360"],
       "applicationCategory": "HealthApplication",
-      "operatingSystem": "iOS, Android, Web, Cloud",
-      "description": "Multi-platform healthcare, AI nutrition tracking, 3D wellness (grovr360), and telehealth ecosystem — built, passed store compliance review, and published on the Google Play Store & Apple App Store (React Native Expo), paired with Next.js & Three.js web/admin dashboards, NestJS + Prisma + Redis + LiveKit WebRTC + RevenueCat + Stripe Connect backend, and two-tier AWS Kubernetes cloud infrastructure (EKS + EC2 k3s).",
+      "operatingSystem": "iOS, Android, Web, AWS Cloud",
+      "description":
+        "Multi-platform healthcare, AI nutrition tracking, interactive 3D wellness (grovr360), and telehealth ecosystem by YouFresh LLC — built, passed store compliance review, and published on the Google Play Store & Apple App Store (React Native Expo), paired with Next.js & Three.js web/admin dashboards, NestJS + Prisma + Redis + LiveKit WebRTC + RevenueCat + Stripe Connect backend, and two-tier AWS Kubernetes cloud infrastructure (EKS + EC2 k3s).",
+      "author": {
+        "@id": `${siteUrl}/#person`,
+      },
       "creator": {
-        "@id": `${siteUrl}/#person`
-      }
+        "@id": `${siteUrl}/#person`,
+      },
+      "publisher": {
+        "@id": `${siteUrl}/#youfresh`,
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+      },
     },
     {
       "@type": "SoftwareApplication",
@@ -228,11 +265,12 @@ const jsonLd = {
       "name": "Waave",
       "applicationCategory": "SocialNetworkingApplication",
       "operatingSystem": "All",
-      "description": "Enterprise-grade NestJS microservices platform featuring 10 services, gRPC/Kafka messaging, Redis caching, Double Ratchet E2EE Chat, and Model Context Protocol (MCP) AI Agents.",
+      "description":
+        "Enterprise-grade NestJS microservices platform featuring 10 services, gRPC/Kafka messaging, Redis caching, Double Ratchet E2EE Chat, and Model Context Protocol (MCP) AI Agents.",
       "creator": {
-        "@id": `${siteUrl}/#person`
+        "@id": `${siteUrl}/#person`,
       },
-      "downloadUrl": "https://github.com/shariyerShazan/my-product"
+      "downloadUrl": "https://github.com/shariyerShazan/my-product",
     },
     {
       "@type": "SoftwareApplication",
@@ -240,13 +278,47 @@ const jsonLd = {
       "name": "Finn",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "All",
-      "description": "Real-time auction and classified ads marketplace featuring fixed price checkouts, live bidding systems, Socket.io chat, and Stripe Connect pay splitting.",
+      "description":
+        "Real-time auction and classified ads marketplace featuring fixed price checkouts, live bidding systems, Socket.io chat, and Stripe Connect pay splitting.",
       "creator": {
-        "@id": `${siteUrl}/#person`
+        "@id": `${siteUrl}/#person`,
       },
-      "downloadUrl": "https://github.com/shariyerShazan/Finn-Nestjs-Marketplace-Backend"
-    }
-  ]
+      "downloadUrl": "https://github.com/shariyerShazan/Finn-Nestjs-Marketplace-Backend",
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${siteUrl}/#faq`,
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who is Shariyer Shazan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text":
+              "Shariyer Shazan (Md Shariyer Shazan) is a Lead Software & DevOps Engineer at YouFresh LLC and a verified core contributor to the NestJS framework (3 merged pull requests in nestjs/nest). He specializes in backend systems, full-stack mobile/web apps, and AWS/Kubernetes DevOps.",
+          },
+        },
+        {
+          "@type": "Question",
+          "name": "What does Shariyer Shazan build at YouFresh LLC and Grovr?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text":
+              "At YouFresh LLC, Shariyer Shazan leads end-to-end engineering, cloud architecture, and DevOps for Grovr: Health 360 — a multi-platform wellness and telehealth ecosystem published on the Google Play Store and Apple App Store, built with React Native (Expo), Next.js, Three.js, NestJS, PostgreSQL, Redis, LiveKit WebRTC, RevenueCat, Stripe Connect, OpenAI Vision/Voice, Terraform (AWS EKS), Ansible (EC2 k3s), Prometheus, and Grafana.",
+          },
+        },
+        {
+          "@type": "Question",
+          "name": "What DevOps and Software Engineering technologies does Shariyer Shazan specialize in?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text":
+              "His core stack spans TypeScript, Node.js, NestJS, Next.js, React Native (Expo), Three.js, PostgreSQL, MongoDB, Redis, Prisma, Apache Kafka, gRPC, GraphQL, Socket.IO, LiveKit WebRTC, AWS (EKS, EC2, VPC, ECR, Multi-AZ RDS, ElastiCache, S3, ALB), Kubernetes, k3s, Helm, Terraform, Ansible, Docker, GitHub Actions, Jenkins, Prometheus, Grafana, OpenAI, Google Gemini, LangChain, and MCP.",
+          },
+        },
+      ],
+    },
+  ],
 };
 
 export default function RootLayout({

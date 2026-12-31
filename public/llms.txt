@@ -1,0 +1,43 @@
+# Shariyer Shazan (Md Shariyer Shazan)
+
+> Lead Software & DevOps Engineer at YouFresh LLC, building Grovr: Health 360 (published on Google Play Store & Apple App Store) and NestJS Core Contributor (3 merged PRs into nestjs/nest master).
+
+- **Website:** https://shariyer-shazan.vercel.app
+- **Email:** shariyershazan1@gmail.com
+- **Location:** Tejgaon, Dhaka, Bangladesh (Remote, USA)
+- **GitHub:** https://github.com/shariyerShazan
+- **LinkedIn:** https://www.linkedin.com/in/md-shariyerShazan
+- **X (Twitter):** https://x.com/SJan_1293
+- **Resume:** https://drive.google.com/file/d/1vq9T0M7qWBFi7xLagAcx9nojvnApvJyQ/view?usp=sharing
+
+## Current Role — YouFresh LLC (Grovr: Health 360)
+- **Company:** YouFresh LLC (Jun 2026 – Present · Remote, USA)
+- **Progression:**
+  - Lead Software & DevOps Engineer (Jan 2027 – Present)
+  - Lead Software Engineer (Jun 2026 – Dec 2026)
+- **Product:** Grovr: Health 360 — multi-platform healthcare, AI nutrition, interactive 3D wellness (grovr360), and telehealth ecosystem.
+- **Achievements:**
+  - Built, passed store compliance review, and published Grovr: Health 360 (React Native / Expo) on the Google Play Store & Apple App Store with Apple Health & Google Health Connect sync, barcode/menu scanning, RevenueCat IAP subscriptions, and a Next.js + Three.js admin/web dashboard.
+  - Architected NestJS, PostgreSQL (Prisma), and Redis backend with Socket.IO real-time messaging, LiveKit (WebRTC) video/audio consultations, Stripe Connect payouts, and OpenAI Vision/Voice meal analysis.
+  - Engineered two-tier AWS Cloud & Kubernetes DevOps infrastructure with Terraform (AWS EKS, VPC, ECR, Multi-AZ RDS, ElastiCache Redis, S3, IAM, ALB), Ansible on EC2 (k3s, Helm, Caddy), GitHub Actions, Jenkins, Prometheus, and Grafana.
+
+## Previous Role — Softvence
+- **Company:** Softvence (Aug 2025 – Oct 2026 · 1 yr 3 mos · Dhaka, Bangladesh)
+- **Progression:**
+  - Full-Stack Developer (Apr 2026 – Oct 2026)
+  - Backend Developer (Aug 2025 – Mar 2026)
+- **Product:** PCR Canine Registry SaaS Platform (NestJS, PostgreSQL, Prisma, Stripe, Cloudinary, React, TypeScript, Vite, Redux Toolkit).
+
+## Open Source — NestJS Core Contributor
+- Official contributor to `nestjs/nest` (`master` branch) with 3 merged pull requests:
+  - PR #17430 — Singleton Provider Reuse in Lazily Loaded Modules
+  - PR #17618 — Provider Discovery for Custom Decorators & Value Providers
+  - PR #17631 — Lazy Module Logger Lifecycle Restoration
+
+## Core Stack
+- **Languages & Tools:** TypeScript, JavaScript, Bash, Jest, Cursor, Git, GitHub, Postman, pnpm
+- **Backend & Real-Time:** Node.js, NestJS, Express.js, Apache Kafka, gRPC, GraphQL, Socket.IO, WebRTC, LiveKit, Swagger/OpenAPI, JWT
+- **Databases & Caching:** PostgreSQL, MongoDB, Redis, Prisma, Mongoose
+- **DevOps & Cloud:** AWS (EKS, EC2, VPC, ECR, Multi-AZ RDS, ElastiCache, S3, ALB, IAM), Kubernetes, k3s, Helm, Terraform, Ansible, Docker, Jenkins, GitHub Actions, Prometheus, Grafana, Nginx, Caddy, Linux
+- **Frontend & Mobile:** React.js, Next.js, React Native, Expo, Vite, Redux Toolkit, Tailwind CSS, Three.js
+- **AI & Payments:** OpenAI (Vision, Voice & LLMs), Google Gemini, Claude, LangChain, Model Context Protocol (MCP), Stripe Connect, RevenueCat, Firebase, Cloudinary
