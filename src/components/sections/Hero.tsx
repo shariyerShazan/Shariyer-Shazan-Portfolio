@@ -116,7 +116,7 @@ const Hero = () => {
               </div>
               <div>
                 <div className="text-xs font-semibold text-white font-sans">Grovr: Health 360</div>
-                <div className="text-[11px] font-mono text-slate-400 mt-0.5">App Store, Play Store &amp; AWS</div>
+                <div className="text-[11px] font-mono text-slate-400 mt-0.5">Published · Play Store &amp; App Store</div>
               </div>
             </a>
 

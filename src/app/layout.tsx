@@ -109,7 +109,7 @@ const jsonLd = {
       "familyName": "Shazan",
       "additionalName": "Shariyer Shazan",
       "jobTitle": "Lead Software & DevOps Engineer",
-      "description": "Lead Software & DevOps Engineer at YouFresh LLC and verified NestJS core framework contributor (3 merged PRs). Specializes in backend systems, full-stack ecosystems, cloud architecture, and AWS/Kubernetes DevOps — taking complex products from system design and code to the Apple App Store, Google Play Store, and production cloud.",
+      "description": "Lead Software & DevOps Engineer at YouFresh LLC and verified NestJS core framework contributor (3 merged PRs). Specializes in backend systems, full-stack ecosystems, cloud architecture, and AWS/Kubernetes DevOps — taking complex products from system design and code all the way to published apps on the Google Play Store & Apple App Store and production AWS cloud.",
       "url": siteUrl,
       "image": `${siteUrl}/profile.jpg`,
       "email": "shariyershazan1@gmail.com",
@@ -217,7 +217,7 @@ const jsonLd = {
       "name": "Grovr: Health 360",
       "applicationCategory": "HealthApplication",
       "operatingSystem": "iOS, Android, Web, Cloud",
-      "description": "Multi-platform healthcare, AI nutrition tracking, 3D wellness (grovr360), and telehealth ecosystem connecting Members, certified Providers, and Administrators across React Native (Expo) on Apple App Store & Google Play Store, Next.js & Three.js web dashboards, NestJS + Prisma + Redis + LiveKit WebRTC + RevenueCat + Stripe Connect backend, and two-tier AWS Kubernetes cloud infrastructure (EKS + EC2 k3s).",
+      "description": "Multi-platform healthcare, AI nutrition tracking, 3D wellness (grovr360), and telehealth ecosystem — built, passed store compliance review, and published on the Google Play Store & Apple App Store (React Native Expo), paired with Next.js & Three.js web/admin dashboards, NestJS + Prisma + Redis + LiveKit WebRTC + RevenueCat + Stripe Connect backend, and two-tier AWS Kubernetes cloud infrastructure (EKS + EC2 k3s).",
       "creator": {
         "@id": `${siteUrl}/#person`
       }

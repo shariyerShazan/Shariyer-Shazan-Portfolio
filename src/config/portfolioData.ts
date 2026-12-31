@@ -23,8 +23,8 @@ export const portfolioData: PortfolioData = {
   role: "Lead Software & DevOps Engineer",
   roles: [
     "AWS EKS, k3s & Kubernetes cloud architecture",
+    "published Google Play & Apple App Store apps (Expo)",
     "scalable NestJS, Node.js & distributed microservices",
-    "App Store & Play Store React Native (Expo) ecosystems",
     "real-time Socket.IO & LiveKit (WebRTC) platforms",
     "AI systems (OpenAI, Gemini, LangChain, MCP)",
     "Stripe Connect & RevenueCat IAP monetization",
@@ -33,7 +33,7 @@ export const portfolioData: PortfolioData = {
   resumeLink:
     "https://drive.google.com/file/d/1vq9T0M7qWBFi7xLagAcx9nojvnApvJyQ/view?usp=sharing",
   careerObjective:
-    "Lead Software & DevOps Engineer specializing in backend systems, full-stack ecosystems, cloud architecture, and AWS/Kubernetes DevOps — taking complex products from system design and code all the way to the Apple App Store, Google Play Store, and production cloud. Verified NestJS core contributor (3 merged PRs) experienced in NestJS, TypeScript, Next.js, React Native (Expo), Three.js, LiveKit WebRTC, RevenueCat, Stripe Connect, OpenAI, Gemini, MCP, Terraform, Ansible, EKS, and k3s.",
+    "Lead Software & DevOps Engineer specializing in backend systems, full-stack ecosystems, cloud architecture, and AWS/Kubernetes DevOps — taking complex products from system design and code all the way to published apps on the Google Play Store & Apple App Store and production AWS cloud. Verified NestJS core contributor (3 merged PRs) experienced in NestJS, TypeScript, Next.js, React Native (Expo), Three.js, LiveKit WebRTC, RevenueCat, Stripe Connect, OpenAI, Gemini, MCP, Terraform, Ansible, EKS, and k3s.",
   languages: [
     "English (Fluent)",
     "Bangla (Native)",
@@ -41,7 +41,7 @@ export const portfolioData: PortfolioData = {
     "Urdu (Conversational)",
   ],
   about:
-    "Lead Software & DevOps Engineer specializing in backend systems, full-stack ecosystems, cloud architecture, and AWS/Kubernetes DevOps — taking complex products from system design and code all the way to the Apple App Store, Google Play Store, and production cloud. At YouFresh LLC, I lead end-to-end engineering and DevOps for Grovr: Health 360 across iOS, Android, Next.js & Three.js web dashboards, NestJS APIs, and two-tier AWS EKS/k3s cloud infrastructure. Verified core contributor to NestJS (3 PRs merged into master), building AI systems with OpenAI, Google Gemini, LangChain, and MCP using AI-native engineering workflows (Claude, Gemini, Cursor).",
+    "Lead Software & DevOps Engineer specializing in backend systems, full-stack ecosystems, cloud architecture, and AWS/Kubernetes DevOps — taking complex products from system design and code all the way to published apps on the Google Play Store & Apple App Store and production AWS cloud. At YouFresh LLC, I lead end-to-end engineering and DevOps for Grovr: Health 360 across published iOS & Android apps, Next.js & Three.js web dashboards, NestJS APIs, and two-tier AWS EKS/k3s cloud infrastructure. Verified core contributor to NestJS (3 PRs merged into master), building AI systems with OpenAI, Google Gemini, LangChain, and MCP using AI-native engineering workflows (Claude, Gemini, Cursor).",
   education: [
     {
       school: "Southeast University",
@@ -68,10 +68,10 @@ export const portfolioData: PortfolioData = {
       ],
       description: [
         "Leading end-to-end product engineering, cloud architecture, and DevOps operations for Grovr: Health 360, a multi-platform wellness ecosystem spanning iOS, Android, Web/Admin Dashboard, Backend API, and AWS Cloud.",
+        "Built, passed store compliance review, and published the cross-platform React Native (Expo) mobile app (Grovr: Health 360) on the Google Play Store & Apple App Store, featuring Apple Health & Google Health Connect sync, barcode/menu scanning, RevenueCat IAP subscriptions, and a Next.js admin dashboard with live feature-flag controls, RBAC, and analytics.",
+        "Architected a scalable NestJS, PostgreSQL (Prisma), and Redis backend featuring Socket.IO real-time messaging, LiveKit (WebRTC) video/audio consultations, Stripe Connect payouts, webhook-verified subscription lifecycle management, and OpenAI Vision/Voice meal analysis.",
         "Engineered a two-tier AWS infrastructure with automated CI/CD via GitHub Actions and Jenkins — provisioning production with Terraform (AWS EKS, VPC, ECR, Multi-AZ RDS, ElastiCache Redis, S3, IAM, ALB) and staging/dev environments with Ansible on EC2 (k3s, Helm, RDS, S3, Caddy).",
         "Implemented full-stack observability, performance monitoring, and automated alerting using Prometheus and Grafana.",
-        "Architected a scalable NestJS, PostgreSQL (Prisma), and Redis backend featuring Socket.IO real-time messaging, LiveKit (WebRTC) video/audio consultations, Stripe Connect payouts, RevenueCat (Apple IAP & Google Play Billing) subscription verification, and OpenAI Vision/Voice meal analysis.",
-        "Built and shipped the cross-platform React Native (Expo) app to the Apple App Store & Google Play Store with Apple Health & Google Health Connect sync, barcode/menu scanning, and a Next.js admin dashboard with live feature-flag controls, RBAC, and analytics.",
       ],
       tech: [
         "NestJS",
@@ -289,9 +289,9 @@ export const portfolioData: PortfolioData = {
       title: "Grovr: Health 360 — Multi-Platform Healthcare, AI & Telehealth Ecosystem",
       isConfidential: true,
       description:
-        "Flagship production wellness ecosystem engineered at YouFresh LLC and shipped to the Apple App Store, Google Play Store, and AWS Cloud. Unites Members, certified Wellness Providers, and Administrators across a React Native (Expo) mobile app, Next.js & Three.js web/admin dashboards, a scalable NestJS + PostgreSQL (Prisma) + Redis backend, and a two-tier AWS Kubernetes cloud infrastructure automated with Terraform, Ansible, GitHub Actions, and Jenkins.",
+        "Flagship production wellness ecosystem engineered at YouFresh LLC — built, passed store compliance review, and published on the Google Play Store, Apple App Store, and production AWS Cloud. Unites Members, certified Wellness Providers, and Administrators across a published React Native (Expo) mobile app, Next.js & Three.js web/admin dashboards, a scalable NestJS + PostgreSQL (Prisma) + Redis backend, and a two-tier AWS Kubernetes cloud infrastructure automated with Terraform, Ansible, GitHub Actions, and Jenkins.",
       highlights: [
-        "Multi-Platform Ecosystem: Shipped React Native (Expo SDK 57) mobile app to Apple App Store & Google Play Store, Next.js 16 executive admin dashboard (live feature-flag controls, RBAC, Recharts analytics), Three.js interactive 3D body wellness (`grovr360`), and NestJS 11 + Prisma 7 backend.",
+        "Published Multi-Platform Ecosystem: Built, passed store compliance review, and published React Native (Expo SDK 57) mobile app on the Google Play Store & Apple App Store, paired with a Next.js 16 admin dashboard (live feature-flag controls, RBAC, analytics), Three.js interactive 3D body wellness (`grovr360`), and NestJS 11 + Prisma 7 backend.",
         "AI Meal, Barcode & Menu Scanner: OpenAI GPT-4o Vision & Whisper voice transcription (`POST /track-meal/transcribe`) for photo, voice, barcode, and restaurant menu meal analysis alongside Apple HealthKit & Google Health Connect biometric sync.",
         "LiveKit WebRTC & Real-Time Sockets: Live audio/video telehealth consultations powered by `LiveKit (WebRTC)`, `Socket.IO` (`/chats`, `/notification`) with Redis pub/sub adapter, and dual push notifications (Firebase FCM HTTP v1 + Apple APNs).",
         "Dual Monetization Architecture: `RevenueCat` subscription verification for Apple IAP & Google Play Billing combined with `Stripe Connect` provider onboarding, commission splits, and automated payouts.",

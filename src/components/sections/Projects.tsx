@@ -2,7 +2,7 @@
 
 import React from "react";
 import { portfolioData } from "../../config/portfolioData";
-import { FiGithub, FiLock, FiTerminal, FiArrowUpRight } from "react-icons/fi";
+import { FiGithub, FiLock, FiTerminal, FiArrowUpRight, FiCheckCircle } from "react-icons/fi";
 
 const renderInlineCode = (text: string) => {
   const segments = text.split(/(`[^`]+`)/g);
@@ -75,6 +75,12 @@ const Projects = () => {
 
                   {/* Links Row */}
                   <div className="flex flex-wrap items-center gap-2">
+                    {isGrovr && (
+                      <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-500/10 border border-emerald-500/25 text-xs font-mono text-emerald-400">
+                        <FiCheckCircle className="w-3.5 h-3.5" />
+                        <span>Published · Play Store &amp; App Store</span>
+                      </span>
+                    )}
                     {project.isConfidential &&
                       !project.backendLink &&
                       !project.frontendLink &&
@@ -82,7 +88,7 @@ const Projects = () => {
                       !project.liveLink && (
                         <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/[0.04] border border-white/[0.08] text-xs font-mono text-slate-300">
                           <FiLock className="w-3.5 h-3.5 text-slate-400" />
-                          <span>Private Production / NDA</span>
+                          <span>Private Repo / NDA</span>
                         </span>
                       )}
                     {project.backendLink && (

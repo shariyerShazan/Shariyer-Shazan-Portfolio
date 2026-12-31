@@ -26,12 +26,13 @@ export default function Home() {
         <p>
           Md Shariyer Shazan is a Lead Software &amp; DevOps Engineer based in Tejgaon, Dhaka, Bangladesh, specializing in
           backend systems, full-stack ecosystems, cloud architecture, and AWS/Kubernetes DevOps — taking complex products
-          from system design and code all the way to the Apple App Store, Google Play Store, and production cloud.
+          from system design and code all the way to published apps on the Google Play Store &amp; Apple App Store and production AWS cloud.
         </p>
         <p>
           At YouFresh LLC (Jun 2026 – Present, Remote, USA), he progressed from Lead Software Engineer (Jun 2026 – Dec 2026)
           to Lead Software &amp; DevOps Engineer (Jan 2027 – Present), leading end-to-end product engineering, cloud architecture,
-          and DevOps operations for Grovr: Health 360 across iOS, Android, Next.js &amp; Three.js web/admin dashboards,
+          and DevOps operations for Grovr: Health 360 — passing store compliance review and publishing the React Native (Expo) app
+          on the Google Play Store &amp; Apple App Store alongside Next.js &amp; Three.js web/admin dashboards,
           NestJS/PostgreSQL/Redis backend APIs, LiveKit WebRTC consultations, RevenueCat IAP, Stripe Connect, OpenAI Vision/Voice,
           and two-tier AWS EKS (Terraform) &amp; EC2 k3s (Ansible) infrastructure monitored with Prometheus and Grafana.
         </p>
