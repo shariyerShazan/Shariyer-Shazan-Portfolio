@@ -61,10 +61,11 @@ export const portfolioData: PortfolioData = {
       company: "YouFresh LLC",
       role: "Lead Software & DevOps Engineer",
       period: "JUN 2026 – PRESENT",
+      totalDuration: "Full-time",
       location: "Remote, USA",
       roleHistory: [
         { title: "Lead Software & DevOps Engineer", period: "Jan 2027 – Present" },
-        { title: "Lead Software Engineer", period: "Jun 2026 – Dec 2026" },
+        { title: "Lead Software Engineer", period: "Jun 2026 – Dec 2026", duration: "7 mos" },
       ],
       description: [
         "Leading end-to-end product engineering, cloud architecture, and DevOps operations for Grovr: Health 360, a multi-platform wellness ecosystem spanning iOS, Android, Web/Admin Dashboard, Backend API, and AWS Cloud.",
@@ -105,10 +106,11 @@ export const portfolioData: PortfolioData = {
       company: "Softvence",
       role: "Full-Stack Developer",
       period: "AUG 2025 – OCT 2026",
+      totalDuration: "1 yr 3 mos",
       location: "Dhaka, Bangladesh",
       roleHistory: [
-        { title: "Full-Stack Developer", period: "Apr 2026 – Oct 2026" },
-        { title: "Backend Developer", period: "Aug 2025 – Mar 2026" },
+        { title: "Full-Stack Developer", period: "Apr 2026 – Oct 2026", duration: "7 mos" },
+        { title: "Backend Developer", period: "Aug 2025 – Mar 2026", duration: "8 mos" },
       ],
       description: [
         "Architected and delivered a full-stack Canine Registry SaaS Platform using NestJS, PostgreSQL, Prisma, Stripe, and Cloudinary on the backend and React, TypeScript, Vite, and Redux Toolkit on the frontend.",

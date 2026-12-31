@@ -15,12 +15,14 @@ export interface Education {
 export interface ExperienceRole {
   title: string;
   period: string;
+  duration?: string;
 }
 
 export interface Experience {
   company: string;
   role: string;
   period: string;
+  totalDuration?: string;
   location?: string;
   roleHistory?: ExperienceRole[];
   description: string[];
