@@ -69,10 +69,39 @@ const Experience = () => {
                   </div>
 
                   {/* Location Meta */}
-                  <div className="flex items-center gap-1.5 text-xs font-mono text-slate-400 mb-6">
+                  <div className="flex items-center gap-1.5 text-xs font-mono text-slate-400 mb-5">
                     <FaMapMarkerAlt className="text-slate-500 text-xs" />
                     <span>{exp.location || "Dhaka, Bangladesh"}</span>
                   </div>
+
+                  {/* Role Progression History */}
+                  {exp.roleHistory && exp.roleHistory.length > 0 && (
+                    <div className="mb-6 p-3.5 sm:p-4 rounded-xl bg-white/[0.02] border border-white/[0.06] space-y-2">
+                      <div className="text-[11px] font-mono text-slate-400 uppercase tracking-wider">
+                        Role Progression
+                      </div>
+                      <div className="flex flex-col sm:flex-row sm:flex-wrap gap-2 sm:gap-3">
+                        {exp.roleHistory.map((item, rIdx) => (
+                          <div
+                            key={item.title}
+                            className="inline-flex items-center justify-between sm:justify-start gap-2.5 px-3 py-1.5 rounded-lg bg-white/[0.03] border border-white/[0.07] text-xs"
+                          >
+                            <span className="flex items-center gap-2 font-medium text-slate-100">
+                              <span
+                                className={`w-1.5 h-1.5 rounded-full ${
+                                  rIdx === 0 && isCurrent ? "bg-emerald-400" : "bg-[#38bdf8]"
+                                }`}
+                              />
+                              {item.title}
+                            </span>
+                            <span className="font-mono text-[11px] text-slate-400">
+                              {item.period}
+                            </span>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  )}
 
                   {/* Responsibilities & Achievements */}
                   <div className="space-y-3 mb-8">

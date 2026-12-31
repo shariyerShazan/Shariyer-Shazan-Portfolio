@@ -33,7 +33,7 @@ const Contact = () => {
       } else {
         setError(true);
       }
-    } catch (err) {
+    } catch {
       setError(true);
     } finally {
       setLoading(false);
@@ -84,7 +84,7 @@ const Contact = () => {
                   {portfolioData.name}
                 </div>
                 <div className="text-xs text-emerald-400 font-mono mt-0.5">
-                  Lead Full-Stack &amp; DevOps Engineer
+                  {portfolioData.role}
                 </div>
                 <div className="text-xs text-slate-400 font-sans mt-0.5">
                   YouFresh LLC

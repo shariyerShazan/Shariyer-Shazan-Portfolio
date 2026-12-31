@@ -95,7 +95,7 @@ const OpenSource = () => {
                           <div className="flex items-center gap-2.5 flex-wrap">
                             <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-md text-xs font-mono font-semibold bg-red-500/10 border border-red-500/20 text-red-400">
                               <FiGitPullRequest className="w-3 h-3" />
-                              <span>PR #{pr.prNumber}</span>
+                              <span>PR #{pr.prNumber.replace(/^#/, "")}</span>
                             </span>
                             <h4 className="text-base sm:text-lg font-semibold text-white tracking-tight font-sans">
                               {pr.title}

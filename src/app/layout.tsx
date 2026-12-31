@@ -15,13 +15,13 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://shariyer-shazan.ver
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Shariyer Shazan | Lead Full-Stack & DevOps Engineer (Node.js, NestJS, AWS, Kubernetes)",
+    default: "Shariyer Shazan | Lead Software & DevOps Engineer (NestJS, AWS EKS, Kubernetes, React Native)",
     template: "%s | Shariyer Shazan"
   },
   verification: {
     google: "google1d6343d8e9a74899",
   },
-  description: "Official portfolio of Shariyer Shazan — Lead Full-Stack & DevOps Engineer at YouFresh LLC. Core NestJS framework contributor specializing in Node.js, NestJS, AWS EKS, Kubernetes, Terraform, React Native, and distributed microservices.",
+  description: "Official portfolio of Shariyer Shazan — Lead Software & DevOps Engineer at YouFresh LLC (Grovr: Health 360). Core NestJS framework contributor (3 merged PRs) specializing in NestJS, Node.js, TypeScript, AWS EKS, k3s, Kubernetes, Terraform, Ansible, React Native (Expo), Next.js, Three.js, LiveKit WebRTC, RevenueCat, and AI systems.",
   alternates: {
     canonical: "/",
   },
@@ -32,8 +32,10 @@ export const metadata: Metadata = {
     "Shariyer Shazan YouFresh",
     "YouFresh LLC Lead Engineer",
     "Grovr Developer",
+    "Grovr Health 360",
+    "Lead Software & DevOps Engineer",
     "Lead DevOps Engineer",
-    "Lead Full Stack Developer",
+    "Lead Software Engineer",
     "Backend Specialist",
     "NestJS Core Contributor",
     "AWS EKS Engineer",
@@ -42,6 +44,8 @@ export const metadata: Metadata = {
     "NestJS Developer",
     "Microservice Architecture",
     "React Native Expo Developer",
+    "LiveKit WebRTC Engineer",
+    "RevenueCat IAP Developer",
     "TypeScript Engineer",
     "Kafka Event-Driven Developer",
     "Dhaka DevOps Engineer",
@@ -73,22 +77,22 @@ export const metadata: Metadata = {
     type: "profile",
     locale: "en_US",
     url: siteUrl,
-    title: "Shariyer Shazan | Lead Full-Stack & DevOps Engineer (Node.js, NestJS, AWS, Kubernetes)",
-    description: "Official portfolio of Shariyer Shazan — Lead Full-Stack & DevOps Engineer at YouFresh LLC. Core NestJS contributor specializing in Node.js, AWS EKS, Kubernetes, Terraform, React Native, and distributed microservices.",
+    title: "Shariyer Shazan | Lead Software & DevOps Engineer (NestJS, AWS EKS, Kubernetes, React Native)",
+    description: "Official portfolio of Shariyer Shazan — Lead Software & DevOps Engineer at YouFresh LLC (Grovr: Health 360). Core NestJS contributor specializing in NestJS, AWS EKS, k3s, Terraform, Ansible, React Native (Expo), LiveKit WebRTC, RevenueCat, and AI systems.",
     siteName: "Shariyer Shazan Portfolio",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Shariyer Shazan - Lead Full-Stack & DevOps Engineer Portfolio",
+        alt: "Shariyer Shazan - Lead Software & DevOps Engineer Portfolio",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Shariyer Shazan | Lead Full-Stack & DevOps Engineer (Node.js, NestJS, AWS, Kubernetes)",
-    description: "Official portfolio of Shariyer Shazan — Lead Full-Stack & DevOps Engineer at YouFresh LLC. Core NestJS contributor specializing in Node.js, AWS EKS, Kubernetes, Terraform, React Native, and distributed microservices.",
+    title: "Shariyer Shazan | Lead Software & DevOps Engineer (NestJS, AWS EKS, Kubernetes, React Native)",
+    description: "Official portfolio of Shariyer Shazan — Lead Software & DevOps Engineer at YouFresh LLC (Grovr: Health 360). Core NestJS contributor specializing in NestJS, AWS EKS, k3s, Terraform, Ansible, React Native (Expo), LiveKit WebRTC, RevenueCat, and AI systems.",
     creator: "@SJan_1293",
     images: ["/og-image.png"],
   },
@@ -104,8 +108,8 @@ const jsonLd = {
       "givenName": "Md Shariyer",
       "familyName": "Shazan",
       "additionalName": "Shariyer Shazan",
-      "jobTitle": "Lead Full-Stack & DevOps Engineer",
-      "description": "Lead Full-Stack & DevOps Engineer at YouFresh LLC and verified NestJS core framework contributor. Specializes in building distributed systems, event-driven microservices (Kafka, gRPC, Redis), cloud infrastructure (AWS EKS, EC2, Kubernetes, Terraform, Helm, Ansible), cross-platform mobile apps (React Native, Expo), and AI integrations (OpenAI GPT-4o Vision, Whisper, MCP).",
+      "jobTitle": "Lead Software & DevOps Engineer",
+      "description": "Lead Software & DevOps Engineer at YouFresh LLC and verified NestJS core framework contributor (3 merged PRs). Specializes in backend systems, full-stack ecosystems, cloud architecture, and AWS/Kubernetes DevOps — taking complex products from system design and code to the Apple App Store, Google Play Store, and production cloud.",
       "url": siteUrl,
       "image": `${siteUrl}/profile.jpg`,
       "email": "shariyershazan1@gmail.com",
@@ -144,41 +148,37 @@ const jsonLd = {
       ],
       "hasOccupation": {
         "@type": "Occupation",
-        "name": "Lead Full-Stack & DevOps Engineer",
-        "description": "Architects scalable distributed systems, event-driven microservices, cloud-native infrastructure with AWS EKS and Kubernetes, and AI-integrated healthcare platforms.",
-        "skills": "Node.js, NestJS, TypeScript, AWS EKS, EC2, Kubernetes, Terraform, Ansible, Docker, Helm, Kafka, gRPC, PostgreSQL, Prisma, Redis, React Native, Expo, Next.js, OpenAI GPT-4o Vision, Whisper, Stripe Connect"
+        "name": "Lead Software & DevOps Engineer",
+        "description": "Architects scalable distributed systems, event-driven microservices, cloud-native AWS EKS/k3s infrastructure, cross-platform App Store/Play Store mobile apps, and AI-integrated healthcare platforms.",
+        "skills": "TypeScript, JavaScript, Bash, Node.js, NestJS, Express.js, AWS EKS, EC2, k3s, Kubernetes, Terraform, Ansible, Docker, Helm, Jenkins, GitHub Actions, Prometheus, Grafana, Nginx, Caddy, Kafka, gRPC, GraphQL, PostgreSQL, Prisma, MongoDB, Mongoose, Redis, React, Next.js, Vite, Three.js, React Native, Expo, Socket.IO, LiveKit WebRTC, OpenAI, Google Gemini, Claude, LangChain, MCP, Stripe Connect, RevenueCat, Jest"
       },
       "knowsAbout": [
         "Software Engineering",
         "DevOps & Cloud Architecture",
-        "Kubernetes & EKS",
+        "Kubernetes, AWS EKS & k3s",
         "Terraform Infrastructure as Code",
         "Ansible Configuration Management",
         "Helm Charts",
+        "Prometheus & Grafana Observability",
         "Backend Development",
         "System Architecture",
         "Node.js",
         "NestJS Core Framework",
         "TypeScript",
-        "React Native",
-        "Expo SDK",
-        "Next.js App Router",
+        "React Native & Expo (App Store & Play Store)",
+        "Next.js & Three.js",
         "Distributed Systems",
         "Apache Kafka",
-        "gRPC",
+        "gRPC & GraphQL",
         "Redis Caching",
-        "PostgreSQL",
-        "Prisma ORM",
-        "MongoDB",
+        "PostgreSQL & Prisma",
+        "MongoDB & Mongoose",
         "Docker",
-        "CI/CD Automation",
-        "REST APIs",
+        "CI/CD Automation (GitHub Actions & Jenkins)",
         "Socket.IO",
-        "WebRTC Audio Video Signaling",
-        "Model Context Protocol (MCP)",
-        "OpenAI GPT-4o Vision",
-        "Whisper Audio AI",
-        "Stripe Connect"
+        "WebRTC & LiveKit",
+        "OpenAI, Google Gemini, LangChain & MCP",
+        "Stripe Connect & RevenueCat (Apple IAP & Google Play Billing)"
       ],
       "sameAs": [
         "https://www.linkedin.com/in/md-shariyerShazan",
@@ -193,7 +193,7 @@ const jsonLd = {
       "@id": `${siteUrl}/#website`,
       "url": siteUrl,
       "name": "Shariyer Shazan Portfolio",
-      "description": "Official engineering portfolio of Md Shariyer Shazan, Lead Full-Stack & DevOps Engineer and NestJS Core Contributor.",
+      "description": "Official engineering portfolio of Md Shariyer Shazan, Lead Software & DevOps Engineer and NestJS Core Contributor.",
       "author": {
         "@id": `${siteUrl}/#person`
       }
@@ -202,22 +202,22 @@ const jsonLd = {
       "@type": "WebPage",
       "@id": `${siteUrl}/#webpage`,
       "url": siteUrl,
-      "name": "Shariyer Shazan | Lead Full-Stack & DevOps Engineer (Node.js, NestJS, AWS, Kubernetes)",
+      "name": "Shariyer Shazan | Lead Software & DevOps Engineer (NestJS, AWS EKS, Kubernetes, React Native)",
       "isPartOf": {
         "@id": `${siteUrl}/#website`
       },
       "about": {
         "@id": `${siteUrl}/#person`
       },
-      "description": "Official engineering portfolio of Shariyer Shazan — Lead Full-Stack & DevOps Engineer at YouFresh LLC. Specializing in Node.js, NestJS, AWS EKS, Kubernetes, Terraform, React Native, and distributed microservices."
+      "description": "Official engineering portfolio of Shariyer Shazan — Lead Software & DevOps Engineer at YouFresh LLC (Grovr: Health 360). Specializing in NestJS, AWS EKS, k3s, Terraform, Ansible, React Native (Expo), LiveKit WebRTC, RevenueCat, and AI systems."
     },
     {
       "@type": "SoftwareApplication",
       "@id": `${siteUrl}/#grovr`,
-      "name": "Grovr",
+      "name": "Grovr: Health 360",
       "applicationCategory": "HealthApplication",
       "operatingSystem": "iOS, Android, Web, Cloud",
-      "description": "Enterprise healthcare, AI nutrition tracking, and telehealth ecosystem connecting Members, certified Providers, and Administrators across Mobile (React Native Expo 57), Web (Next.js 16), and Kubernetes-backed AWS cloud infrastructure (EKS + EC2 k3s).",
+      "description": "Multi-platform healthcare, AI nutrition tracking, 3D wellness (grovr360), and telehealth ecosystem connecting Members, certified Providers, and Administrators across React Native (Expo) on Apple App Store & Google Play Store, Next.js & Three.js web dashboards, NestJS + Prisma + Redis + LiveKit WebRTC + RevenueCat + Stripe Connect backend, and two-tier AWS Kubernetes cloud infrastructure (EKS + EC2 k3s).",
       "creator": {
         "@id": `${siteUrl}/#person`
       }

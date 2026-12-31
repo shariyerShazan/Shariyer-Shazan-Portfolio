@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from "react";
 import { Button } from "../ui/Button";
 import { portfolioData } from "../../config/portfolioData";
-import { FaLinkedin, FaDownload, FaMapMarkerAlt, FaBriefcase, FaCodeBranch } from "react-icons/fa";
+import { FaDownload, FaMapMarkerAlt, FaBriefcase, FaCodeBranch } from "react-icons/fa";
 import { SiKubernetes } from "react-icons/si";
 import { FiArrowDown, FiArrowUpRight } from "react-icons/fi";
 import { AsciiImage } from "../ui/AsciiImage";
@@ -56,7 +56,7 @@ const Hero = () => {
           <div className="flex flex-wrap items-center gap-3 mb-6">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-mono bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 font-medium">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-              <span>Lead Engineer @ YouFresh LLC</span>
+              <span>Lead Software &amp; DevOps @ YouFresh LLC</span>
             </div>
 
             <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-mono bg-white/[0.04] border border-white/[0.08] text-slate-300">
@@ -115,8 +115,8 @@ const Hero = () => {
                 <FiArrowUpRight className="text-xs text-slate-500 group-hover:text-white transition-colors" />
               </div>
               <div>
-                <div className="text-xs font-semibold text-white font-sans">Grovr Ecosystem</div>
-                <div className="text-[11px] font-mono text-slate-400 mt-0.5">AWS EKS &amp; React Native</div>
+                <div className="text-xs font-semibold text-white font-sans">Grovr: Health 360</div>
+                <div className="text-[11px] font-mono text-slate-400 mt-0.5">App Store, Play Store &amp; AWS</div>
               </div>
             </a>
 

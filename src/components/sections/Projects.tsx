@@ -2,7 +2,24 @@
 
 import React from "react";
 import { portfolioData } from "../../config/portfolioData";
-import { FiGithub, FiExternalLink, FiTerminal, FiArrowUpRight } from "react-icons/fi";
+import { FiGithub, FiLock, FiTerminal, FiArrowUpRight } from "react-icons/fi";
+
+const renderInlineCode = (text: string) => {
+  const segments = text.split(/(`[^`]+`)/g);
+  return segments.map((segment, idx) => {
+    if (segment.startsWith("`") && segment.endsWith("`")) {
+      return (
+        <code
+          key={idx}
+          className="px-1.5 py-0.5 mx-0.5 rounded bg-[#38bdf8]/10 text-[#7dd3fc] border border-[#38bdf8]/20 font-mono text-[11px] sm:text-xs"
+        >
+          {segment.slice(1, -1)}
+        </code>
+      );
+    }
+    return <React.Fragment key={idx}>{segment}</React.Fragment>;
+  });
+};
 
 const Projects = () => {
   return (
@@ -58,6 +75,16 @@ const Projects = () => {
 
                   {/* Links Row */}
                   <div className="flex flex-wrap items-center gap-2">
+                    {project.isConfidential &&
+                      !project.backendLink &&
+                      !project.frontendLink &&
+                      !project.swaggerLink &&
+                      !project.liveLink && (
+                        <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/[0.04] border border-white/[0.08] text-xs font-mono text-slate-300">
+                          <FiLock className="w-3.5 h-3.5 text-slate-400" />
+                          <span>Private Production / NDA</span>
+                        </span>
+                      )}
                     {project.backendLink && (
                       <a
                         href={project.backendLink}
@@ -139,10 +166,10 @@ const Projects = () => {
                               {hasPrefix ? (
                                 <>
                                   <strong className="text-white font-medium">{parts[0]}:</strong>
-                                  <span className="text-slate-300">{parts.slice(1).join(":")}</span>
+                                  <span className="text-slate-300">{renderInlineCode(parts.slice(1).join(":"))}</span>
                                 </>
                               ) : (
-                                highlight
+                                renderInlineCode(highlight)
                               )}
                             </span>
                           </div>
